@@ -14,5 +14,6 @@ test:
 production:
   <<: *default
   database: rails_watch_list_production
-  username: rails_watch_list
-  password: <%= ENV["RAILS_WATCH_LIST_DATABASE_PASSWORD"] %>
+  # username: rails_watch_list
+  # password: <%= ENV["RAILS_WATCH_LIST_DATABASE_PASSWORD"] %>
+  url: <%= ENV["CLOUDINARY_URL"] %>
